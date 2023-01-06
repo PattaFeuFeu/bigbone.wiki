@@ -14,7 +14,7 @@ Renovate the internal code structure, fix bugs that have been annoying users for
 
 ## Release Goal
 
-In this release, we will be mostly enhancing existing functionality, such as completing our API response objects to return more information than before. Also, we might be adding some new functionality.
+Add missing attributes to API response objects. Also, we might be adding some new functionality.
 
 ## Issues
 
