@@ -30,6 +30,10 @@ Two versions of the API exists, `V1` and `V2`, whereas most of the endpoints are
   - 404: `BigboneNotFoundException`
   - 422: `BigboneUnprocessableEntityException`
 
+### Deprecating Old API Endpoints
+- When a new endpoint is implemented (e.g. in V2), we will add this new feature as part of a minor release. At the same time, we will mark the old implementation as deprecated.
+- The deprecated code will be removed as part of the next major release.
+
 ## Examples
 
 ### GET /api/v1/followed_tags
