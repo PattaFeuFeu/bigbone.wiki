@@ -32,3 +32,74 @@ Two versions of the API exists, V1 and V2, whereas most of the endpoints are sti
 
 ## Examples
 
+### GET /api/v1/followed_tags
+
+**Method Signature**
+```kotlin
+getMutes(max_id: String = null, since_id: String = null, min_id: String = null, limit: String = null): List<Tag>
+```
+
+**Method Behaviour**
+- No specific behaviour.
+
+### POST /api/v1/reports
+
+**Method Signature**
+```kotlin
+@JvmOverloads
+postFileReport(account_id: String, status_ids: List<String> = null, comment: String, forward: Boolean = false, category: String = null, rule_ids: List<Int> = null): Report
+```
+
+**Method Behaviour**
+- All Mastodon versions:
+  - Check if "account_id" is set. If not, throw IllegalArgumentException
+  - Check if length of comment is <= 1000 chars. If not, throw IllegalArgumentException
+- Mastodon >= 3.0.0: 
+  - If "forward" is set, forward attribute as part of Mastodon API server request. 
+- Mastodon >= 3.5.0: 
+  - Make sure that "category" and "rule_ids" are set. If this is not the case, throw IllegalArgumentException.
+  - If "category" and "rule_ids" are set, forward them as part of Mastodon API Server request.
+- Mastodon >= 4.0.0: 
+  - Make sure that "rule_ids" is set ("category" is optional). If this is not the case, throw IllegalArgumentException.
+  - throw error if rule_ids is not set, otherwise pass request to Mastodon API
+
+### GET /api/v1/accounts/:id
+
+**Method Signature**
+```kotlin
+getAccount(id: String): Account
+```
+
+**Method Behaviour**
+- All Mastodon versions:
+  - Check if "id" is set. If not, throw IllegalArgumentException
+- Mastodon >= 3.0.0 and Mastodon < 3.3.0:
+  - Set "Account.suspended" to "true", if a HTTP status code 410 is returned, otherwise set to "false"
+
+### POST /api/v1/follow_requests/:account_id/authorize
+
+**Method Signature**
+```kotlin
+postAcceptFollowRequest(accountId: String): Relationship
+```
+
+**Method Behaviour**
+- All Mastodon versions:
+  - Check if "accountId" is set. If not, throw IllegalArgumentException
+
+### GET /api/v1/mutes
+
+**Method Signature**
+```kotlin
+@JvmOverloads
+getMutes(max_id: String = null, since_id: String = null, limit: String = null, mute_expires_at: String = null): Account
+```
+
+**Method Behaviour**
+- Mastodon >= 3.0.0:
+  - Check if "max_id", "since_id", and/or "limit" are set. If yes, forward them as part of the Mastodon API server request.
+- Mastodon >= 3.3.0:
+  - Check if "mute_expires_at" is set. If yes, forward it as part of the Mastodon API server request.
+
+
+
