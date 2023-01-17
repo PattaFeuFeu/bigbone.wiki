@@ -36,22 +36,12 @@ Two versions of the API exists, `V1` and `V2`, whereas most of the endpoints are
 
 ## Examples
 
-### GET /api/v1/followed_tags
-
-**Method Signature**
-```kotlin
-getMutes(max_id: String = null, since_id: String = null, min_id: String = null, limit: String = null): List<Tag>
-```
-
-**Method Behaviour**
-- No specific behaviour.
-
 ### POST /api/v1/reports
 
 **Method Signature**
 ```kotlin
 @JvmOverloads
-postFileReport(account_id: String, status_ids: List<String> = null, comment: String, forward: Boolean = false, category: String = null, rule_ids: List<Int> = null): Report
+fileReport(account_id: String, status_ids: List<String> = null, comment: String, forward: Boolean = false, category: String = null, rule_ids: List<Int> = null): Report
 ```
 
 **Method Behaviour**
@@ -84,7 +74,7 @@ getAccount(id: String): Account
 
 **Method Signature**
 ```kotlin
-postAcceptFollowRequest(accountId: String): Relationship
+authorizeFollowRequest(accountId: String): Relationship
 ```
 
 **Method Behaviour**
