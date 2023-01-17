@@ -1,7 +1,7 @@
 # Overview
 
-Bigbone does not yet implement all the endpoints that are offered by the [Mastodon API](https://docs.joinmastodon.org/methods/). We use this page to
-provide an overview of which endpoints have been implemented and to what extent. This information applies to the latest version of Bigbone. 
+BigBone does not yet implement all the endpoints that are offered by the [Mastodon API](https://docs.joinmastodon.org/methods/). We use this page to
+provide an overview of which endpoints have been implemented and to what extent. This information applies to the latest version of BigBone. 
 
 We use the __Status__ column to provide information about the current implementation status of this endpoint. Values are as follows:
 
@@ -559,7 +559,7 @@ https://docs.joinmastodon.org/methods/oembed/
 | `GET /api/oembed` | Get OEmbed info as JSON | 🔴     |          |
 
 ## Reactive Implementation
-Bigbone offers reactive endpoints based on RxJava as well. We have not listed the detailed implementation status here, but we are aware that not all endpoints
+BigBone offers reactive endpoints based on RxJava as well. We have not listed the detailed implementation status here, but we are aware that not all endpoints
 are offered as rx endpoints yet. It might also happen that they are not complete in terms of parameters or response objects. We will try to clean this up as 
 we go along and implement missing functionality. If you think, a specific rx endpoint is critical to have, please open an issue in the
 [Issues](https://github.com/andregasser/bigbone/issues) section or even better, provide a pull request.
