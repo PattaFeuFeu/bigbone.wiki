@@ -21,7 +21,7 @@ https://docs.joinmastodon.org/methods/apps/   https://img.shields.io/badge/versi
 
 | Method                                | Description           | Status | Comments                                      | 
 |---------------------------------------|-----------------------|--------|-----------------------------------------------|
-| `POST /api/v1/apps`                   | Create an application | 🟠     | `AppRegistration` entity needs to be updated. |
+| `POST /api/v1/apps`                   | Create an application | 🟢     |                                               |
 | `GET /api/v1/apps/verify_credentials` | Verify your app works | 🔴     |                                               |
 
 #### OAuth
