@@ -51,7 +51,7 @@ https://docs.joinmastodon.org/methods/accounts/
 | `POST /api/v1/accounts`                           | Register an account                      |  🔴     |                                                                                                           |
 | `GET /api/v1/accounts/verify_credentials`         | Verify account credentials               |  🟠     | Should return `CredentialAccount`instead of `Account`.                                                    |
 | `PATCH /api/v1/accounts/update_credentials`       | Update account credentials               |  🟠     | `locked`, `bot`, `discoverable`, `fields_attributes`, `source` query parameters are missing.              |
-| `GET /api/v1/accounts/:id`                        | Get account                              |  🟠     | `Account`entity needs to be updated.                                                                      |
+| `GET /api/v1/accounts/:id`                        | Get account                              |  🟢     |                                                                       |
 | `GET /api/v1/accounts/:id/statuses`               | Get account's statuses                   |  🟠     | `max_id`, `since_id`, `min_id`, `limit`, `exclude_reblogs`, `tagged` query parameters are missing.        |
 | `GET /api/v1/accounts/:id/followers`              | Get account's followers                  |  🟠     | `min_id` query parameter missing. `Account` entity needs to be updated.                                   |
 | `GET /api/v1/accounts/:id/following`              | Get account's following                  |  🟠     | `min_id` query parameter missing. `Account` entity needs to be updated.                                   |
@@ -307,7 +307,7 @@ https://docs.joinmastodon.org/methods/lists/
 
 | Method                              | Description               | Status | Comments                                   | 
 |-------------------------------------|---------------------------|--------|--------------------------------------------|
-| `GET /api/v1/lists`                 | View your lists           | 🟠     | `MastodonList` entity needs to be updated. |
+| `GET /api/v1/lists`                 | View your lists           | 🟢     |                                            |
 | `GET /api/v1/lists`                 | Show a single list        | 🔴     |                                            |
 | `POST /api/v1/lists`                | Create a list             | 🔴     |                                            |
 | `PUT /api/v1/lists/:id`             | Update a list             | 🔴     |                                            |
