@@ -227,8 +227,7 @@ https://docs.joinmastodon.org/methods/statuses/
 
 | Method                                   | Description                              | Status | Comments                                                                                           | 
 |------------------------------------------|------------------------------------------|--------|----------------------------------------------------------------------------------------------------|
-| `POST /api/v1/statuses`                  | Post a new status                        | 🟠     | `Status` entity needs to be updated.
-|
+| `POST /api/v1/statuses`                  | Post a new status                        | 🟠     | `Status` entity needs to be updated.|
 | `GET /api/v1/statuses/:id`               | View a single status                     | 🟠     | `Status` entity needs to be updated.                                                               |
 | `DELETE /api/v1/statuses/:id`            | Delete a single status                   | 🟠     | `Status` entity needs to be updated.                                                               |
 | `GET /api/v1/statuses/:id/context`       | Get parent and child statuses in context | 🟠     | `Status` entity needs to be updated.                                                               |
