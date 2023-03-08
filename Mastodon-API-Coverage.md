@@ -308,13 +308,13 @@ https://docs.joinmastodon.org/methods/lists/
 | Method                              | Description               | Status | Comments                                   | 
 |-------------------------------------|---------------------------|--------|--------------------------------------------|
 | `GET /api/v1/lists`                 | View your lists           | 🟢     |                                            |
-| `GET /api/v1/lists`                 | Show a single list        | 🔴     |                                            |
-| `POST /api/v1/lists`                | Create a list             | 🔴     |                                            |
-| `PUT /api/v1/lists/:id`             | Update a list             | 🔴     |                                            |
-| `DELETE /api/v1/lists/:id`          | Delete a list             | 🔴     |                                            |
-| `GET /api/v1/lists/:id/accounts`    | View accounts in a list   | 🔴     |                                            |
-| `POST /api/v1/lists/:id/accounts`   | Add accounts to a list    | 🔴     |                                            |
-| `DELETE /api/v1/lists/:id/accounts` | Remove accounts from list | 🔴     |                                            |
+| `GET /api/v1/lists`                 | Show a single list        | 🟢     |                                            |
+| `POST /api/v1/lists`                | Create a list             | 🟢     |                                            |
+| `PUT /api/v1/lists/:id`             | Update a list             | 🟢     |                                            |
+| `DELETE /api/v1/lists/:id`          | Delete a list             | 🟢     |                                            |
+| `GET /api/v1/lists/:id/accounts`    | View accounts in a list   | 🟢     |                                            |
+| `POST /api/v1/lists/:id/accounts`   | Add accounts to a list    | 🟢     |                                            |
+| `DELETE /api/v1/lists/:id/accounts` | Remove accounts from list | 🟢     |                                            |
 
 #### Markers
 
