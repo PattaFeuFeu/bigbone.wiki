@@ -227,7 +227,8 @@ https://docs.joinmastodon.org/methods/statuses/
 
 | Method                                   | Description                              | Status | Comments                                                                                           | 
 |------------------------------------------|------------------------------------------|--------|----------------------------------------------------------------------------------------------------|
-| `POST /api/v1/statuses`                  | Post a new status                        | 🟠     | `poll`, `language`, `scheduled_at` request parameter missing. `Status` entity needs to be updated. |
+| `POST /api/v1/statuses`                  | Post a new status                        | 🟠     | `Status` entity needs to be updated.
+|
 | `GET /api/v1/statuses/:id`               | View a single status                     | 🟠     | `Status` entity needs to be updated.                                                               |
 | `DELETE /api/v1/statuses/:id`            | Delete a single status                   | 🟠     | `Status` entity needs to be updated.                                                               |
 | `GET /api/v1/statuses/:id/context`       | Get parent and child statuses in context | 🟠     | `Status` entity needs to be updated.                                                               |
@@ -237,12 +238,12 @@ https://docs.joinmastodon.org/methods/statuses/
 | `POST /api/v1/statuses/:id/unfavourite`  | Unfavourite a status                     | 🟠     | `Status` entity needs to be updated.                                                               |
 | `POST /api/v1/statuses/:id/reblog`       | Boost a status                           | 🟠     | `Status` entity needs to be updated.                                                               |
 | `POST /api/v1/statuses/:id/unreblog`     | Undo boost of a status                   | 🟠     | `Status` entity needs to be updated.                                                               |
-| `POST /api/v1/statuses/:id/bookmark`     | Bookmark a status                        | 🔴     |                                                                                                    |
-| `POST /api/v1/statuses/:id/unbookmark`   | Undo bookmark of a status                | 🔴     |                                                                                                    |
-| `POST /api/v1/statuses/:id/mute`         | Mute a conversation                      | 🔴     |                                                                                                    |
-| `POST /api/v1/statuses/:id/unmute`       | Unmute a conversation                    | 🔴     |                                                                                                    |
-| `POST /api/v1/statuses/:id/pin`          | Pin status to profile                    | 🔴     |                                                                                                    |
-| `POST /api/v1/statuses/:id/unpin`        | Unpin status from profile                | 🔴     |                                                                                                    |
+| `POST /api/v1/statuses/:id/bookmark`     | Bookmark a status                        | 🟠     | `Status` entity needs to be updated.                                                        |
+| `POST /api/v1/statuses/:id/unbookmark`   | Undo bookmark of a status                | 🟠     | `Status` entity needs to be updated.                                                                                                   |
+| `POST /api/v1/statuses/:id/mute`         | Mute a conversation                      | 🟠     | `Status` entity needs to be updated.                                                                                                   |
+| `POST /api/v1/statuses/:id/unmute`       | Unmute a conversation                    | 🟠     | `Status` entity needs to be updated.                                                             |
+| `POST /api/v1/statuses/:id/pin`          | Pin status to profile                    | 🟠     | `Status` entity needs to be updated.                                                       |
+| `POST /api/v1/statuses/:id/unpin`        | Unpin status from profile                | 🟠     | `Status` entity needs to be updated.                                                               |
 | `PUT /api/v1/statuses/:id`               | Edit a status                            | 🔴     |                                                                                                    |
 | `GET /api/v1/statuses/:id/history`       | View edit history of a status            | 🔴     |                                                                                                    |
 | `GET /api/v1/statuses/:id/source`        | View status source                       | 🔴     |                                                                                                    |
