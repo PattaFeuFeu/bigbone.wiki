@@ -84,6 +84,24 @@ you might end up having trouble making the ElasticSearch service work. If Elasti
 complaining about the vm.max_map_count setting being wrongly configured, try to switch from the WSL2 backend 
 to the Hyper-V backend. It will run slower, but at least it works. 
 
+### Docker Complains About Unavailable Ports
+When spinning up the Docker Compose environment, it can happen that Docker complains about ports that are unavailable.
+Something like this could be logged on the console:
+
+```bash
+docker : Error response from daemon: Ports are not available: listen tcp 0.0.0.0:1433: bind: 
+An attempt was made to access a socket in a way forbidden by its access permissions.
+At line:1 char:1
+```
+
+If this happen, the issue can usually be resolved when running the following commands and trying again after:
+
+```bash
+$ net stop winnat
+$ net start winnat
+```
+
+
 ## Snapshot Releases
 We publish snapshot releases to Maven Central every now and then to get some feedback from 
 the public. 
