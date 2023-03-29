@@ -74,7 +74,9 @@ Initially, two user accounts are provisioned, so you can login with them if you 
 The SSL certificate required to handle requests via https were created using 
 [mkcert](https://github.com/FiloSottile/mkcert):
 
-'mkcert localhost 127.0.0.1 ::1'
+```bash
+mkcert localhost 127.0.0.1 ::1
+```
 
 ### Known Issues
 
