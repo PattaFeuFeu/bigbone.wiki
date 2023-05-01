@@ -20,16 +20,6 @@ Add missing attributes to API response objects. Also, we might be adding some ne
 
 [Issues planned for Release 2.1.0](https://github.com/andregasser/bigbone/issues?q=milestone%3A2.1.0)
 
-# Release 2.2.0
-
-## Release Goal
-
-Not defined yet.
-
-## Issues
-
-Not defined yet.
-
 # Release 3.0.0
 
 ## Release Goal
@@ -38,4 +28,4 @@ Not defined yet.
 
 ## Issues
 
-Not defined yet.
+[Issues planned for Release 3.0.0](https://github.com/andregasser/bigbone/issues?q=milestone%3A3.0.0)
