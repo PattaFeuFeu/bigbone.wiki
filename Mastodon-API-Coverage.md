@@ -22,7 +22,7 @@ https://docs.joinmastodon.org/methods/apps/   https://img.shields.io/badge/versi
 | Method                                | Description           | Status | Comments                                      | 
 |---------------------------------------|-----------------------|--------|-----------------------------------------------|
 | `POST /api/v1/apps`                   | Create an application | 🟢     |                                               |
-| `GET /api/v1/apps/verify_credentials` | Verify your app works | 🔴     |                                               |
+| `GET /api/v1/apps/verify_credentials` | Verify your app works | 🟢     |                                               |
 
 #### OAuth
 
@@ -48,7 +48,7 @@ https://docs.joinmastodon.org/methods/accounts/
 
 | Method                                            | Description                              |  Status | Comments                                                                                                  | 
 |---------------------------------------------------|------------------------------------------|---------|-----------------------------------------------------------------------------------------------------------|
-| `POST /api/v1/accounts`                           | Register an account                      |  🔴     |                                                                                                           |
+| `POST /api/v1/accounts`                           | Register an account                      |  🟠     | `details` query parameter missing.                                                                                                          |
 | `GET /api/v1/accounts/verify_credentials`         | Verify account credentials               |  🟠     | Should return `CredentialAccount`instead of `Account`.                                                    |
 | `PATCH /api/v1/accounts/update_credentials`       | Update account credentials               |  🟠     | `locked`, `bot`, `discoverable`, `fields_attributes`, `source` query parameters are missing.              |
 | `GET /api/v1/accounts/:id`                        | Get account                              |  🟢     |                                                                       |
@@ -217,9 +217,9 @@ https://docs.joinmastodon.org/methods/tags/
 
 | Method                           | Description                         | Status | Comments | 
 |----------------------------------|-------------------------------------|--------|----------|
-| `GET /api/v1/tags/:id`           | View information about a single tag | 🔴     |          |
-| `POST /api/v1/tags/:id/follow`   | Follow a hashtag                    | 🔴     |          |
-| `POST /api/v1/tags/:id/unfollow` | Unfollow a hashtag                  | 🔴     |          |
+| `GET /api/v1/tags/:id`           | View information about a single tag | 🟢     |          |
+| `POST /api/v1/tags/:id/follow`   | Follow a hashtag                    | 🟢     |          |
+| `POST /api/v1/tags/:id/unfollow` | Unfollow a hashtag                  | 🟢     |          |
 
 ### Statuses
 
@@ -243,9 +243,9 @@ https://docs.joinmastodon.org/methods/statuses/
 | `POST /api/v1/statuses/:id/unmute`       | Unmute a conversation                    | 🟠     | `Status` entity needs to be updated.                                                             |
 | `POST /api/v1/statuses/:id/pin`          | Pin status to profile                    | 🟠     | `Status` entity needs to be updated.                                                       |
 | `POST /api/v1/statuses/:id/unpin`        | Unpin status from profile                | 🟠     | `Status` entity needs to be updated.                                                               |
-| `PUT /api/v1/statuses/:id`               | Edit a status                            | 🔴     |                                                                                                    |
-| `GET /api/v1/statuses/:id/history`       | View edit history of a status            | 🔴     |                                                                                                    |
-| `GET /api/v1/statuses/:id/source`        | View status source                       | 🔴     |                                                                                                    |
+| `PUT /api/v1/statuses/:id`               | Edit a status                            | 🟢     |                                                                                                    |
+| `GET /api/v1/statuses/:id/history`       | View edit history of a status            | 🟢     |                                                                                                    |
+| `GET /api/v1/statuses/:id/source`        | View status source                       | 🟢     |                                                                                                    |
 | `GET /api/v1/statuses/:id/card`          | (DEPRECATED) Fetch preview card          | 🟠     | `Card` entity needs to be updated.                                                                 |
 
 #### Media
@@ -257,7 +257,7 @@ https://docs.joinmastodon.org/methods/media/
 | `POST /api/v2/media`    | Upload media as an attachment (async)      | 🔴     |                                                                                                              |
 | `GET /api/v1/media/:id` | Get media attachment                       | 🔴     |                                                                                                              |
 | `PUT /api/v1/media/:id` | Update media attachment                    | 🔴     |                                                                                                              |
-| `POST /api/v1/media`    | (DEPRECATED) Upload media as an attachment | 🟠     | `thumbnail`, `description`, `focus` request parameters are missing. `Attachment` entity needs to be updated. |
+| `POST /api/v1/media`    | (DEPRECATED) Upload media as an attachment | 🟠     | `thumbnail` request parameter is missing. `Attachment` entity needs to be updated. |
 
 #### Polls
 
@@ -265,8 +265,8 @@ https://docs.joinmastodon.org/methods/polls/
 
 | Method                         | Description    | Status | Comments | 
 |--------------------------------|----------------|--------|----------|
-| `GET /api/v1/polls/:id`        | View a poll    | 🔴     |          |
-| `POST /api/v1/polls/:id/votes` | Vote on a poll | 🔴     |          |
+| `GET /api/v1/polls/:id`        | View a poll    | 🟢     |          |
+| `POST /api/v1/polls/:id/votes` | Vote on a poll | 🟢     |          |
 
 #### Scheduled Statuses
 
@@ -369,9 +369,9 @@ https://docs.joinmastodon.org/methods/push/
 
 https://docs.joinmastodon.org/methods/search/
 
-| Method               | Description      | Status | Comments | 
-|----------------------|------------------|--------|----------|
-| `GET /api/v2/search` | Perform a search | 🔴     |          |
+| Method               | Description      | Status | Comments                                              | 
+|----------------------|------------------|--------|-------------------------------------------------------|
+| `GET /api/v2/search` | Perform a search | 🟠     | All query parameters missing except `q` and `resolve` |
 
 ### Instance
 
