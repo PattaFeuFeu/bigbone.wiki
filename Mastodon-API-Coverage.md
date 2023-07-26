@@ -123,20 +123,20 @@ __Server-side (V2) methods__
 
 | Method                                     | Description                         | Status | Comments | 
 |--------------------------------------------|-------------------------------------|--------|----------|
-| `GET /api/v2/filters`                      | View all filters                    | 🔴     |          |
-| `GET /api/v2/filters/:id`                  | View a specific filter              | 🔴     |          |
-| `POST /api/v2/filters`                     | Create a filter                     | 🔴     |          |
-| `PUT /api/v2/filters/:id`                  | Update a filter                     | 🔴     |          |
-| `DELETE /api/v2/filters/:id`               | Delete a filter                     | 🔴     |          |
-| `GET /api/v2/filters/:filter_id/keywords`  | View keywords added to a filter     | 🔴     |          |
-| `POST /api/v2/filters/:filter_id/keywords` | Add a keyword to a filter           | 🔴     |          |
-| `GET /api/v2/filters/keywords/:id`         | View a single keyword               | 🔴     |          |
-| `PUT /api/v2/filters/keywords/:id`         | Edit a keyword within a filter      | 🔴     |          |
-| `DELETE /api/v2/filters/keywords/:id`      | Remove keywords from a filter       | 🔴     |          |
-| `GET /api/v2/filters/:filter_id/statuses`  | View all status filters             | 🔴     |          |
-| `POST /api/v2/filters/:filter_id/statuses` | Add a status to a filter group      | 🔴     |          |
-| `GET /api/v2/filters/statuses/:id`         | View a single status filter         | 🔴     |          |
-| `DELETE /api/v2/filters/statuses/:id`      | Remove a status from a filter group | 🔴     |          |
+| `GET /api/v2/filters`                      | View all filters                    | 🟢     |          |
+| `GET /api/v2/filters/:id`                  | View a specific filter              | 🟢     |          |
+| `POST /api/v2/filters`                     | Create a filter                     | 🟢     |          |
+| `PUT /api/v2/filters/:id`                  | Update a filter                     | 🟢     |          |
+| `DELETE /api/v2/filters/:id`               | Delete a filter                     | 🟢     |          |
+| `GET /api/v2/filters/:filter_id/keywords`  | View keywords added to a filter     | 🟢     |          |
+| `POST /api/v2/filters/:filter_id/keywords` | Add a keyword to a filter           | 🟢     |          |
+| `GET /api/v2/filters/keywords/:id`         | View a single keyword               | 🟢     |          |
+| `PUT /api/v2/filters/keywords/:id`         | Edit a keyword within a filter      | 🟢     |          |
+| `DELETE /api/v2/filters/keywords/:id`      | Remove keywords from a filter       | 🟢     |          |
+| `GET /api/v2/filters/:filter_id/statuses`  | View all status filters             | 🟢     |          |
+| `POST /api/v2/filters/:filter_id/statuses` | Add a status to a filter group      | 🟢     |          |
+| `GET /api/v2/filters/statuses/:id`         | View a single status filter         | 🟢     |          |
+| `DELETE /api/v2/filters/statuses/:id`      | Remove a status from a filter group | 🟢     |          |
 
 
 __Client-side (v1) methods__
@@ -297,9 +297,9 @@ https://docs.joinmastodon.org/methods/conversations/
 
 | Method                                | Description                 | Status | Comments | 
 |---------------------------------------|-----------------------------|--------|----------|
-| `GET /api/v1/conversations`           | View all conversations      | 🔴     |          |
-| `DELETE /api/v1/conversations/:id`    | Remove a conversation       | 🔴     |          |
-| `POST /api/v1/conversations/:id/read` | Mark a conversation as read | 🔴     |          |
+| `GET /api/v1/conversations`           | View all conversations      | 🟢     |          |
+| `DELETE /api/v1/conversations/:id`    | Remove a conversation       | 🟢     |          |
+| `POST /api/v1/conversations/:id/read` | Mark a conversation as read | 🟢     |          |
 
 #### Lists
 
@@ -403,7 +403,7 @@ https://docs.joinmastodon.org/methods/directory/
 
 | Method                  | Description            | Status | Comments | 
 |-------------------------|------------------------|--------|----------|
-| `GET /api/v1/directory` | View profile directory | 🔴     |          |
+| `GET /api/v1/directory` | View profile directory | 🟢     |          |
 
 #### Custom Emojis
 
