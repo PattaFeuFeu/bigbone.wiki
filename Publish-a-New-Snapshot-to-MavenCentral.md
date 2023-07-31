@@ -4,7 +4,7 @@ Build a new Snapshot
 2. git pull
 3. gradlew check -> ensure no errors
 4. gradlew publish -> pushes to MavenCentral snapshots
-5. Get snapshot timestamp from MavenCentral 
+5. Get snapshot timestamp from MavenCentral: https://s01.oss.sonatype.org/content/repositories/snapshots/social/bigbone/bigbone/2.0.0-SNAPSHOT/
 
 6. Create an annotaged tag on the commit to be used for the snapshot:
    
