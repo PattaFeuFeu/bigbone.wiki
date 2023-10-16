@@ -55,7 +55,7 @@ https://docs.joinmastodon.org/methods/accounts/
 | `GET /api/v1/accounts/:id/statuses`               | Get account's statuses                   |  🟠     | `max_id`, `since_id`, `min_id`, `limit`, `exclude_reblogs`, `tagged` query parameters are missing.        |
 | `GET /api/v1/accounts/:id/followers`              | Get account's followers                  |  🟠     | `min_id` query parameter missing. `Account` entity needs to be updated.                                   |
 | `GET /api/v1/accounts/:id/following`              | Get account's following                  |  🟠     | `min_id` query parameter missing. `Account` entity needs to be updated.                                   |
-| `GET /api/v1/accounts/:id/featured_tags`          | Get account's featured tags              |  🔴     |                                                                                                           |
+| `GET /api/v1/accounts/:id/featured_tags`          | Get account's featured tags              |  🟢     |                                                                                                           |
 | `GET /api/v1/accounts/:id/lists`                  | Get lists containing this account        |  🔴     |                                                                                                           |
 | `GET /api/v1/accounts/:id/follow`                 | Follow account                           |  🟠     | `reblogs`, `notify`, `languages` query parameters are missing. `Relationship` entity needs to be updated. |
 | `POST /api/v1/accounts/:id/unfollow`              | Unfollow account                         |  🟠     | `Relationship` entity needs to be updated.                                                                |
@@ -155,7 +155,7 @@ https://docs.joinmastodon.org/methods/reports/
 
 | Method                 | Description   | Status | Comments                                                                                                               | 
 |------------------------|---------------|--------|------------------------------------------------------------------------------------------------------------------------|
-| `POST /api/v1/reports` | File a report | 🟠     | `status_ids`, `forward`, `category`, `rule_ids` form data parameters are missing. `Report` entity needs to be updated. |
+| `POST /api/v1/reports` | File a report | 🟢     |  |
 
 #### Follow Requests
 
