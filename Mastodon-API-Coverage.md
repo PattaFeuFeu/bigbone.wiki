@@ -78,7 +78,7 @@ https://docs.joinmastodon.org/methods/bookmarks/
 
 | Method                  | Description              | Status | Comments | 
 |-------------------------|--------------------------|--------|----------|
-| `GET /api/v1/bookmarks` | View bookmarked statuses | 🔴     |          |
+| `GET /api/v1/bookmarks` | View bookmarked statuses | 🟢     |          |
 
 #### Favourites
 
@@ -86,7 +86,7 @@ https://docs.joinmastodon.org/methods/favourites/
 
 | Method                   | Description            | Status | Comments                                                               | 
 |--------------------------|------------------------|--------|------------------------------------------------------------------------|
-| `GET /api/v1/favourites` | View favourited status | 🟠     | `min_id` query parameter missing. `Status` entity needs to be updated. |
+| `GET /api/v1/favourites` | View favourited status | 🟢     |  |
 
 #### Mutes
 
@@ -94,7 +94,7 @@ https://docs.joinmastodon.org/methods/mutes/
 
 | Method              | Description         | Status | Comments                              | 
 |---------------------|---------------------|--------|---------------------------------------|
-| `GET /api/v1/mutes` | View muted accounts | 🟠     | `Account` entity needs to be updated. |
+| `GET /api/v1/mutes` | View muted accounts | 🟢     |  |
 
 #### Blocks
 
@@ -102,7 +102,7 @@ https://docs.joinmastodon.org/methods/blocks/
 
 | Method               | Description        | Status | Comments                                                                | 
 |----------------------|--------------------|--------|-------------------------------------------------------------------------|
-| `GET /api/v1/blocks` | View blocked users | 🟠     | `min_id` query parameter missing. `Account` entity needs to be updated. |
+| `GET /api/v1/blocks` | View blocked users | 🟢     |  |
 
 
 #### Domain Blocks
@@ -111,9 +111,9 @@ https://docs.joinmastodon.org/methods/domain_blocks/
 
 | Method                         | Description       | Status | Comments | 
 |--------------------------------|-------------------|--------|----------|
-| `GET /api/v1/domain_blocks`    | Get domain blocks | 🔴     |          |
-| `POST /api/v1/domain_blocks`   | Block a domain    | 🔴     |          |
-| `DELETE /api/v1/domain_blocks` | Unblock a domain  | 🔴     |          |
+| `GET /api/v1/domain_blocks`    | Get domain blocks | 🟢     |          |
+| `POST /api/v1/domain_blocks`   | Block a domain    | 🟢     |          |
+| `DELETE /api/v1/domain_blocks` | Unblock a domain  | 🟢     |          |
 
 #### Filters
 
@@ -163,9 +163,9 @@ https://docs.joinmastodon.org/methods/follow_requests/
 
 | Method                                               | Description                  | Status | Comments                                   | 
 |------------------------------------------------------|------------------------------|--------|--------------------------------------------|
-| `GET /api/v1/follow_requests`                        | View pending follow requests | 🟠     | `Account` entity needs to be updated.      |
-| `POST /api/v1/follow_requests/:account_id/authorize` | Accept follow request        | 🟠     | `Relationship` entity needs to be updated. |
-| `POST /api/v1/follow_requests/:account_id/reject`    | Reject follow request        | 🟠     | `Relationship` entity needs to be updated. |
+| `GET /api/v1/follow_requests`                        | View pending follow requests | 🟢     |       |
+| `POST /api/v1/follow_requests/:account_id/authorize` | Accept follow request        | 🟠     | Should return `Relationship`. `Relationship` entity needs to be updated. |
+| `POST /api/v1/follow_requests/:account_id/reject`    | Reject follow request        | 🟠     | Should return `Realtionship`. `Relationship` entity needs to be updated. |
 
 #### Endorsements
 
@@ -173,7 +173,7 @@ https://docs.joinmastodon.org/methods/endorsements/
 
 | Method                     | Description                          | Status | Comments | 
 |----------------------------|--------------------------------------|--------|----------|
-| `GET /api/v1/endorsements` | View currently features profiles  🔴 |        |
+| `GET /api/v1/endorsements` | View currently features profiles  |   🟢     |
 
 #### Featured Tags
 
@@ -181,10 +181,10 @@ https://docs.joinmastodon.org/methods/featured_tags/
 
 | Method                                  | Description                    | Status | Comments | 
 |-----------------------------------------|--------------------------------|--------|----------|
-| `GET /api/v1/featured_tags`             | View your featured tags        | 🔴     |          |
-| `POST /api/v1/featured_tags`            | Feature a tag                  | 🔴     |          |
-| `DELETE /api/v1/featured_tags/:id`      | Unfeature a tag                | 🔴     |          |
-| `GET /api/v1/featured_tags/suggestions` | View suggested tags to feature | 🔴     |          |
+| `GET /api/v1/featured_tags`             | View your featured tags        | 🟢     |          |
+| `POST /api/v1/featured_tags`            | Feature a tag                  | 🟢     |          |
+| `DELETE /api/v1/featured_tags/:id`      | Unfeature a tag                | 🟢     |          |
+| `GET /api/v1/featured_tags/suggestions` | View suggested tags to feature | 🟢     |          |
 
 #### Preferences
 
@@ -192,7 +192,7 @@ https://docs.joinmastodon.org/methods/preferences/
 
 | Method                    | Description           | Status | Comments | 
 |---------------------------|-----------------------|--------|----------|
-| `GET /api/v1/preferences` | View user preferences | 🔴     |          |
+| `GET /api/v1/preferences` | View user preferences | 🟢     |          |
 
 #### Followed Tags
 
@@ -208,8 +208,8 @@ https://docs.joinmastodon.org/methods/suggestions/
 
 | Method                                   | Description                  | Status | Comments | 
 |------------------------------------------|------------------------------|--------|----------|
-| `GET /api/v2/suggestions`                | View follow suggestions (v2) | 🔴     |          |
-| `DELETE /api/v1/suggestions/:account_id` | Remove a suggestion          | 🔴     |          |
+| `GET /api/v2/suggestions`                | View follow suggestions (v2) | 🟢     |          |
+| `DELETE /api/v1/suggestions/:account_id` | Remove a suggestion          | 🟢     |          |
 
 #### Tags
 
@@ -285,9 +285,9 @@ https://docs.joinmastodon.org/methods/timelines/
 
 | Method                                | Description                       | Status | Comments                                                                                                            | 
 |---------------------------------------|-----------------------------------|--------|---------------------------------------------------------------------------------------------------------------------|
-| `GET /api/v1/timelines/public`        | View public timelines             | 🟠     | `only_media`, `min_id` query parameters missing. `Status` entity needs to be updated.                       |
-| `GET /api/v1/timelines/tag/:hashtag`  | View hashtag timeline             | 🟠     | `any`, `all`, `none`, `only_media`, `min_id` query parameters missing. `Status` entity needs to be updated. |
-| `GET /api/v1/timelines/home`          | View home timeline                | 🟠     | `min_id` query parameter missing. `Status` entity needs to be updated.                                              |
+| `GET /api/v1/timelines/public`        | View public timelines             | 🟠     | `only_media` query parameter missing. `Status` entity needs to be updated.                       |
+| `GET /api/v1/timelines/tag/:hashtag`  | View hashtag timeline             | 🟠     | `any`, `all`, `none`, `only_media` query parameters missing. `Status` entity needs to be updated. |
+| `GET /api/v1/timelines/home`          | View home timeline                | 🟠     | `Status` entity needs to be updated.                                              |
 | `GET /api/v1/timelines/list/:list_id` | View list timeline                | 🔴     |                                                                                                                     |
 | `GET /api/v1/timelines/direct`        | (DEPRECATED) View direct timeline | 🔴     |                                                                                                                     |
 
@@ -322,8 +322,8 @@ https://docs.joinmastodon.org/methods/markers/
 
 | Method                 | Description                      | Status | Comments | 
 |------------------------|----------------------------------|--------|----------|
-| `GET /api/v1/markers`  | Get saved timeline positions     | 🔴     |          |
-| `POST /api/v1/markers` | Save your position in a timeline | 🔴     |          |
+| `GET /api/v1/markers`  | Get saved timeline positions     | 🟢     |          |
+| `POST /api/v1/markers` | Save your position in a timeline | 🟢     |          |
 
 #### Streaming
 
@@ -360,10 +360,10 @@ https://docs.joinmastodon.org/methods/push/
 
 | Method                             | Description                     | Status | Comments | 
 |------------------------------------|---------------------------------|--------|----------|
-| `POST /api/v1/push/subscription`   | Subscribe to push notifications | 🔴     |          |
-| `GET /api/v1/push/subscription`    | Get current subscription        | 🔴     |          |
-| `PUT /api/v1/push/subscription`    | Change type of notifications    | 🔴     |          |
-| `DELETE /api/v1/push/subscription` | Remove current subscription     | 🔴     |          |
+| `POST /api/v1/push/subscription`   | Subscribe to push notifications | 🟢     |          |
+| `GET /api/v1/push/subscription`    | Get current subscription        | 🟢     |          |
+| `PUT /api/v1/push/subscription`    | Change type of notifications    | 🟢     |          |
+| `DELETE /api/v1/push/subscription` | Remove current subscription     | 🟢     |          |
 
 ### Search
 
@@ -371,7 +371,7 @@ https://docs.joinmastodon.org/methods/search/
 
 | Method               | Description      | Status | Comments                                              | 
 |----------------------|------------------|--------|-------------------------------------------------------|
-| `GET /api/v2/search` | Perform a search | 🟠     | All query parameters missing except `q` and `resolve` |
+| `GET /api/v2/search` | Perform a search | 🟢      | All query parameters missing except `q` and `resolve` |
 
 ### Instance
 
@@ -379,13 +379,13 @@ https://docs.joinmastodon.org/methods/instance/
 
 | Method                               | Description                               | Status | Comments                               | 
 |--------------------------------------|-------------------------------------------|--------|----------------------------------------|
-| `GET /api/v2/instance`               | View server information                   | 🔴     |                                        |
-| `GET /api/v1/instance/peers`         | List of connected domains                 | 🔴     |                                        |
-| `GET /api/v1/instance/activity`      | Weekly activity                           | 🔴     |                                        |
-| `GET /api/v1/instance/rules`         | List of rules                             | 🔴     |                                        |
-| `GET /api/v1/instance/domain_blocks` | View moderated servers                    | 🔴     |                                        |
-| `GET /api/v1/example`                | View extended description                 | 🔴     |                                        |
-| `GET /api/v1/instance`               | (DEPRECATED) View server information (V1) | 🟠     | `Instance` entity needs to be updated. |
+| `GET /api/v2/instance`               | View server information                   | 🟢     | Available as `getInstance`                                       |
+| `GET /api/v1/instance/peers`         | List of connected domains                 | 🟢     |                                        |
+| `GET /api/v1/instance/activity`      | Weekly activity                           | 🟢     |                                        |
+| `GET /api/v1/instance/rules`         | List of rules                             | 🟢     |                                        |
+| `GET /api/v1/instance/domain_blocks` | View moderated servers                    | 🟢     |                                        |
+| `GET /api/v1/example`                | View extended description                 | 🟢     |                                        |
+| `GET /api/v1/instance`               | (DEPRECATED) View server information (V1) | 🟢     | Available as deprecated `getInstanceV1` |
 
 #### Trends
 
@@ -411,7 +411,7 @@ https://docs.joinmastodon.org/methods/custom_emojis/
 
 | Method                      | Description           | Status | Comments | 
 |-----------------------------|-----------------------|--------|----------|
-| `GET /api/v1/custom_emojis` | View all custom emoji | 🔴     |          |
+| `GET /api/v1/custom_emojis` | View all custom emoji | 🟢     |          |
 
 #### Announcements
 
@@ -419,10 +419,10 @@ https://docs.joinmastodon.org/methods/announcements/
 
 | Method                                             | Description                            | Status | Comments | 
 |----------------------------------------------------|----------------------------------------|--------|----------|
-| `GET /api/v1/announcements`                        | View all announcements                 | 🔴     |          |
-| `POST /api/v1/announcements/:id/dismiss`           | Dismiss an announcement                | 🔴     |          |
-| `PUT /api/v1/announcements/:id/reactions/:name`    | Add a reaction to an announcement      | 🔴     |          |
-| `DELETE /api/v1/announcements/:id/reactions/:name` | Remove a reaction from an announcement | 🔴     |          |
+| `GET /api/v1/announcements`                        | View all announcements                 | 🟢     |          |
+| `POST /api/v1/announcements/:id/dismiss`           | Dismiss an announcement                | 🟢     |          |
+| `PUT /api/v1/announcements/:id/reactions/:name`    | Add a reaction to an announcement      | 🟢     |          |
+| `DELETE /api/v1/announcements/:id/reactions/:name` | Remove a reaction from an announcement | 🟢     |          |
 
 ### Admin
 
@@ -556,7 +556,7 @@ https://docs.joinmastodon.org/methods/oembed/
 
 | Method            | Description             | Status | Comments | 
 |-------------------|-------------------------|--------|----------|
-| `GET /api/oembed` | Get OEmbed info as JSON | 🔴     |          |
+| `GET /api/oembed` | Get OEmbed info as JSON | 🟢     |          |
 
 ## Reactive Implementation
 BigBone offers reactive endpoints based on RxJava as well. We have not listed the detailed implementation status here, but we are aware that not all endpoints
